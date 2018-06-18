@@ -1,4 +1,4 @@
-# Login
+# /basic/login
 Authenticates the user into Zirbana using credentials submitted and returns a JWT token to communicate further.
 
 ### Parameters
